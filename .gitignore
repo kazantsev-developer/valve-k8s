@@ -1,0 +1,27 @@
+# IDE и редакторы (GoLand, PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Секреты и переменные окружения
+.env
+.env.*
+!.env.example
+
+# Python (AI Audit Advisor)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Go и eBPF (скомпилированные бинарники и объектные файлы ядра)
+bin/
+*.o
+*.out
+*.exe
+
+# Frontend (Valve Control Center на React/TS)
+node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
